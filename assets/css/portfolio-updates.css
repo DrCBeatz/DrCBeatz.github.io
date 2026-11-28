@@ -1,0 +1,51 @@
+/* Project summaries share the site's existing light and dark themes. */
+.project-summary-card {
+    height: 100%;
+}
+.project-summary-card .card-body {
+    padding: 1.5rem;
+}
+.project-card .card-text {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.project-stack {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+}
+.project-summary-card .text-link {
+    font-size: 1rem;
+}
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+.project-detail-card .card-img-holder {
+    max-height: none;
+}
+.project-detail-card .card-img {
+    height: auto;
+    max-height: 320px;
+    object-fit: contain;
+    object-position: top;
+}
+
+.project-screenshot-link {
+    display: block;
+    overflow: hidden;
+}
+.project-summary-card .project-screenshot {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    object-position: top;
+}
