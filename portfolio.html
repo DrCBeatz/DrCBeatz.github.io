@@ -5,12 +5,14 @@
 	<!-- Global site tag (gtag.js) - Google Analytics -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-G2RXPSZJFV"></script>
 	<script defer src="google-analytics.js"></script>
-	<title>Bryne Carruthers Web Developer Website - Portfolio</title>
+	<title>Bryne Carruthers | Python Backend Engineer | APIs, AWS and Applied AI</title>
 
 	<!-- Meta -->
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Python backend and applied AI projects by Bryne Carruthers, including a Shopify assistant and a Django chatbot that searches client documents with PostgreSQL and pgvector.">
+	<link rel="canonical" href="https://www.drcbeatz.com/portfolio.html">
 	<link rel="shortcut icon" href="favicon.ico">
 
 	<!-- Google Fonts -->
@@ -21,6 +23,7 @@
 
 	<!-- Theme CSS -->
 	<link id="theme-style" rel="stylesheet" href="assets/css/theme-6.css">
+	<link rel="stylesheet" href="assets/css/portfolio-updates.css">
 
 </head>
 
@@ -40,14 +43,13 @@
 				<div id="navigation" class="collapse navbar-collapse flex-column">
 					<div class="profile-section pt-3 pt-lg-0">
 						<img class="profile-image mb-3 rounded-circle mx-auto"
-							src="assets/images/bcarruthers-photo-cropped.jpg" alt="image">
+							src="assets/images/bcarruthers-photo-cropped.jpg" alt="Bryne Carruthers">
 
-						<div class="bio mb-3">Senior Backend Python Engineer
-							 (Django/DRF, FastAPI) - PostgreSQL - AWS + Terraform - Docker/CI/CD - LLM/RAG</div><!--//bio-->
+						<div class="bio mb-3">Python Backend Engineer<br>APIs, AWS and Applied AI</div><!--//bio-->
 						<ul class="social-list list-inline py-2 mx-auto">
-							<li class="list-inline-item"><a href="https://www.linkedin.com/in/bryne-carruthers/"
-									target="_blank"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
-							<li class="list-inline-item"><a href="https://github.com/drCBeatz/" target="_blank"><i
+							<li class="list-inline-item"><a href="https://www.linkedin.com/in/bryne-carruthers/" aria-label="Bryne Carruthers on LinkedIn"
+									target="_blank" rel="noopener"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+							<li class="list-inline-item"><a href="https://github.com/drCBeatz/" aria-label="Bryne Carruthers on GitHub" target="_blank" rel="noopener"><i
 										class="fab fa-github-alt fa-fw"></i></a></li>
 						</ul><!--//social-list-->
 						<hr>
@@ -63,7 +65,7 @@
 									class="sr-only">(current)</span></a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link" href="Bryne_Carruthers_Senior_Backend_Python_Resume.pdf" target="_blank"><i class="fas fa-file-alt fa-fw me-2"></i>Resume</a>
+							<a class="nav-link" href="Bryne_Carruthers_Backend_Python_Resume.pdf" target="_blank" rel="noopener"><i class="fas fa-file-alt fa-fw me-2"></i>Resume</a>
 						</li>
 					</ul>
 
@@ -71,7 +73,7 @@
 						<hr class="mb-4">
 						<h4 class="toggle-name mb-3 "><i class="fas fa-adjust me-1"></i>Dark Mode</h4>
 
-						<input class="toggle" id="darkmode" type="checkbox">
+						<input class="toggle" id="darkmode" type="checkbox" aria-label="Dark mode">
 						<label class="toggle-btn mx-auto mb-0" for="darkmode"></label>
 
 					</div><!--//dark-mode-toggle-->
@@ -85,8 +87,7 @@
 			<div class="container text-center single-col-max-width">
 				<h2 class="heading">Portfolio</h2>
 				<div class="intro">
-					<p>Welcome to my online portfolio! Here are examples of my most recent work. More coming soon! I'm
-						taking on freelance work at the moment. Want some help building your website?</p>
+					<p>I build Python backends for e-commerce, document search and publishing. These projects include a Shopify assistant used by store staff and a Django chatbot built for a client.</p>
 				</div>
 			</div><!--//container-->
 		</section>
@@ -105,16 +106,57 @@
 				</div>
 
 				<div class="project-cards row isotope">
+					<div class="isotope-item col-12 mb-5 ai ecommerce">
+						<div class="card project-card project-detail-card">
+							<div class="row">
+								<div class="col-12 col-md-4 card-img-holder">
+									<a class="project-screenshot-link" href="assets/images/music-store-assistant-screenshot.png" target="_blank" rel="noopener noreferrer" aria-label="View full screenshot of Music Store Assistant">
+										<img src="assets/images/music-store-assistant-screenshot.png" class="card-img" alt="Music Store Assistant with a natural-language question field and promotion scheduling controls" width="1063" height="784">
+									</a>
+								</div>
+								<div class="col-12 col-md-8">
+									<div class="card-body">
+										<h3 class="card-title">Music Store Assistant</h3>
+										<p class="card-text">I built a Python and Django assistant that let store staff update their live Shopify catalog in plain language. Staff could apply a promotion and have the original prices restored when it ended. I migrated the integration from Shopify’s REST Admin API to GraphQL.</p>
+										<div class="d-flex flex-wrap gap-3">
+											<a class="theme-link" href="assets/images/music-store-assistant-screenshot.png" target="_blank" rel="noopener noreferrer">View screenshot</a>
+											<a class="theme-link" href="https://github.com/DrCBeatz/music-store-assistant">View source on GitHub</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div><!--//col-->
+					<div class="isotope-item col-12 mb-5 ai">
+						<div class="card project-card project-detail-card">
+							<div class="row">
+								<div class="col-12 col-md-4 card-img-holder">
+									<img src="assets/images/vajrayana_chat_screenshot1.png" class="card-img" alt="Vajrayana AI Chat landing page with expert selection">
+								</div>
+								<div class="col-12 col-md-8">
+									<div class="card-body">
+										<h3 class="card-title">Vajrayana AI Chat</h3>
+										<p class="card-text">I built a production Django chatbot for a client. Its retrieval-augmented generation (RAG) workflow uses PostgreSQL and pgvector to find passages in PDFs, web pages and video transcripts for each OpenAI response. I used pytest to reach 96% code coverage and GitHub Actions to test and deploy changes.</p>
+										<p class="card-text"><small class="text-muted">Client: Mary Ferguson</small></p>
+										<div class="d-flex flex-wrap gap-3">
+											<a class="theme-link" href="https://www.vajrayanachat.com/">Visit website</a>
+											<a class="theme-link" href="https://github.com/DrCBeatz/vajrayana-chat">View source on GitHub</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div><!--//col-->
 					<div class="isotope-item col-md-6 mb-5 cms">
 						<div class="card project-card">
 							<div class="row">
 								<div class="col-12 col-xl-5 card-img-holder">
-									<img src="assets/images/JHA_screenshot3.png" class="card-img" alt="image">
+									<img src="assets/images/JHA_screenshot3.png" class="card-img" alt="Jim Hands Auction website">
 								</div>
 								<div class="col-12 col-xl-7">
 									<div class="card-body">
-										<h5 class="card-title"><a href="https://www.jimhandsauction.com" target="_blank"
-												class="theme-link">Jim Hands Auction</a></h5>
+										<h3 class="card-title"><a href="https://www.jimhandsauction.com" target="_blank" rel="noopener"
+												class="theme-link">Jim Hands Auction</a></h3>
 										<p class="card-text">A custom content management system web application for the
 											family run business Jim Hands Auction, Established in 1938.
 											Responsive/Mobile-Friendly, SEO, with A+ security rating on Mozilla
@@ -125,44 +167,9 @@
 								</div>
 							</div>
 							<div class="link-mask">
-								<a class="link-mask-link" href="https://www.jimhandsauction.com" target="_blank"></a>
+								<a class="link-mask-link" tabindex="-1" aria-hidden="true" href="https://www.jimhandsauction.com" target="_blank" rel="noopener"></a>
 								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="https://www.jimhandsauction.com" target="_blank">
-										<i class="fas fa-eye me-2"></i>View Website
-									</a>
-								</div>
-							</div><!--//link-mask-->
-						</div><!--//card-->
-					</div><!--//col-->
-					<div class="isotope-item col-md-6 mb-5 ai">
-						<div class="card project-card">
-							<div class="row">
-								<div class="col-12 col-xl-5 card-img-holder">
-									<img src="assets/images/vajrayana_chat_screenshot1.png" class="card-img"
-										alt="image">
-								</div>
-								<div class="col-12 col-xl-7">
-									<div class="card-body">
-										<h5 class="card-title"><a href="https://www.vajrayanachat.com"
-												target="_blank" class="theme-link">Vajrayana AI Chat</a></h5>
-										<p class="card-text">Vajrayana AI Chat lets the user converse with virtual
-											Tibetan Buddhist teachers and tulkus! Lets the user create their own
-											Experts to converse with; add Documents to create a knowledgebase by
-											uploading Documents
-											(text files, PDFs, web pages, & transcripts automatically generated from
-											Youtube video urls); and view their previous Conversations. Created using
-											the OpenAI Chat Completions API</p>
-											<p class="card-text"><small class="text-muted">Client: Mary Ferguson</small>
-											</p>
-									</div>
-								</div>
-							</div>
-							<div class="link-mask">
-								<a class="link-mask-link" href="https://www.vajrayanachat.com"
-									target="_blank"></a>
-								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="https://www.vajrayanachat.com"
-										target="_blank">
+									<a class="btn btn-secondary" href="https://www.jimhandsauction.com" target="_blank" rel="noopener">
 										<i class="fas fa-eye me-2"></i>View Website
 									</a>
 								</div>
@@ -173,74 +180,59 @@
 						<div class="card project-card">
 							<div class="row">
 								<div class="col-12 col-xl-5 card-img-holder">
-									<img src="assets/images/THA_screenshot_1.png" class="card-img" alt="image">
+									<img src="assets/images/THA_screenshot_1.png" class="card-img" alt="Therapeutic Healing Arts website">
 								</div>
 								<div class="col-12 col-xl-7">
 									<div class="card-body">
-										<h5 class="card-title"><a href="https://www.therapeutichealingarts.ca"
-												target="_blank" class="theme-link">Therapeutic Healing Arts Website</a>
-										</h5>
+										<h3 class="card-title">Therapeutic Healing Arts Website</h3>
 										<p class="card-text">Therapeutic Healing Arts Website - Custom content
 											management system for an acupuncture and traditional Chinese medicine
 											service business (made with Python/Django).</p>
 										<p class="card-text"><small class="text-muted">Client: Valerie Dyer, Registered
 												Acupuncturist</small></p>
+										<div class="d-flex flex-wrap gap-3">
+											<a class="theme-link" href="assets/images/THA_screenshot_1.png">View screenshot</a>
+											<a class="theme-link" href="https://www.therapeutichealingarts.ca">Client website</a>
+										</div>
 									</div>
 								</div>
 							</div>
-							<div class="link-mask">
-								<a class="link-mask-link" href="https://www.therapeutichealingarts.ca"
-									target="_blank"></a>
-								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="https://www.therapeutichealingarts.ca"
-										target="_blank">
-										<i class="fas fa-eye me-2"></i>View Website
-									</a>
-								</div>
-							</div><!--//link-mask-->
 						</div><!--//card-->
 					</div><!--//col-->
 					<div class="isotope-item col-md-6 mb-5 ecommerce cms">
 						<div class="card project-card">
 							<div class="row">
 								<div class="col-12 col-xl-5 card-img-holder">
-									<img src="assets/images/pvm_7.png" class="card-img" alt="image">
+									<img src="assets/images/pvm_7.png" class="card-img" alt="Pasture Valley Marketplace website">
 								</div>
 								<div class="col-12 col-xl-7">
 									<div class="card-body">
-										<h5 class="card-title"><a href="https://www.pasturevalleymarketplace.com"
-												target="_blank" class="theme-link">Pasture Valley Marketplace</a></h5>
+										<h3 class="card-title">Pasture Valley Marketplace</h3>
 										<p class="card-text">Pasture Valley Marketplace is an easy to use content
 											management system and e-commerce web app that helps connect local producers
 											to their customers. Dynamically generates content without knowing any HTML
 											or CSS. Easily generates reports on revenue and inventory.</p>
 										<p class="card-text"><small class="text-muted">Client: Blairich Farms</small>
 										</p>
+										<div class="d-flex flex-wrap gap-3">
+											<a class="theme-link" href="assets/images/pvm_7.png">View screenshot</a>
+											<a class="theme-link" href="https://www.pasturevalleymarketplace.com">Client website</a>
+										</div>
 									</div>
 								</div>
 							</div>
-							<div class="link-mask">
-								<a class="link-mask-link" href="https://www.pasturevalleymarketplace.com"
-									target="_blank"></a>
-								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="https://www.pasturevalleymarketplace.com"
-										target="_blank">
-										<i class="fas fa-eye me-2"></i>View Website
-									</a>
-								</div>
-							</div><!--//link-mask-->
 						</div><!--//card-->
 					</div><!--//col-->
 					<div class="isotope-item col-md-6 mb-5 ecommerce cms image_repository">
 						<div class="card project-card">
 							<div class="row">
 								<div class="col-12 col-xl-5 card-img-holder">
-									<img src="assets/images/dl_3.png" class="card-img" alt="image">
+									<img src="assets/images/dl_3.png" class="card-img" alt="Digi Louvre image gallery">
 								</div>
 								<div class="col-12 col-xl-7">
 									<div class="card-body">
-										<h5 class="card-title"><a href="https://www.qi-images.com" target="_blank"
-												class="theme-link">Digi Louvre</a></h5>
+										<h3 class="card-title"><a href="https://www.qi-images.com" target="_blank" rel="noopener"
+												class="theme-link">Digi Louvre</a></h3>
 										<p class="card-text">Digi Louvre is an easy-to-use web-based digital image
 											content management system that allows artists and photographers to display
 											their images and sell image prints online with PayPal or credit card (via
@@ -250,9 +242,9 @@
 								</div>
 							</div>
 							<div class="link-mask">
-								<a class="link-mask-link" href="https://www.qi-images.com" target="_blank"></a>
+								<a class="link-mask-link" tabindex="-1" aria-hidden="true" href="https://www.qi-images.com" target="_blank" rel="noopener"></a>
 								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="https://www.qi-images.com" target="_blank">
+									<a class="btn btn-secondary" href="https://www.qi-images.com" target="_blank" rel="noopener">
 										<i class="fas fa-eye me-2"></i>View Website
 									</a>
 								</div>
@@ -263,12 +255,12 @@
 						<div class="card project-card">
 							<div class="row">
 								<div class="col-12 col-xl-5 card-img-holder">
-									<img src="assets/images/spacetagram1.png" class="card-img" alt="image">
+									<img src="assets/images/spacetagram1.png" class="card-img" alt="Spacetagram astronomy image gallery">
 								</div>
 								<div class="col-12 col-xl-7">
 									<div class="card-body">
-										<h5 class="card-title"><a href="https://www.spacetagram.io" target="_blank"
-												class="theme-link">Spacetagram</a></h5>
+										<h3 class="card-title"><a href="https://www.spacetagram.io" target="_blank" rel="noopener"
+												class="theme-link">Spacetagram</a></h3>
 										<p class="card-text">Spacetagram is an Instagram-style single page web app that
 											searches and displays images from NASA's Astronomy Picture of the Day API.
 											Made with ES6 Javascript and Svelte JS. Deployed on AWS S3.</p>
@@ -276,9 +268,9 @@
 								</div>
 							</div>
 							<div class="link-mask">
-								<a class="link-mask-link" href="https://www.spacetagram.io" target="_blank"></a>
+								<a class="link-mask-link" tabindex="-1" aria-hidden="true" href="https://www.spacetagram.io" target="_blank" rel="noopener"></a>
 								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="https://www.spacetagram.io" target="_blank">
+									<a class="btn btn-secondary" href="https://www.spacetagram.io" target="_blank" rel="noopener">
 										<i class="fas fa-eye me-2"></i>View Website
 									</a>
 								</div>
@@ -289,12 +281,12 @@
 						<div class="card project-card">
 							<div class="row">
 								<div class="col-12 col-xl-5 card-img-holder">
-									<img src="assets/images/mlt_6.png" class="card-img" alt="image">
+									<img src="assets/images/mlt_6.png" class="card-img" alt="Machine Learning Tool interface">
 								</div>
 								<div class="col-12 col-xl-7">
 									<div class="card-body">
-										<h5 class="card-title"><a href="https://www.machine-learning-tool.com"
-												target="_blank" class="theme-link">Machine Learning Tool</a></h5>
+										<h3 class="card-title"><a href="https://www.machine-learning-tool.com"
+												target="_blank" rel="noopener" class="theme-link">Machine Learning Tool</a></h3>
 										<p class="card-text">This web app lets you train and test various supervised
 											machine learning algorithms and visualize the accuracy (and r2 score) of
 											their results. It allows you to adjust parameters that control the
@@ -305,11 +297,11 @@
 								</div>
 							</div>
 							<div class="link-mask">
-								<a class="link-mask-link" href="https://www.machine-learning-tool.com"
-									target="_blank"></a>
+								<a class="link-mask-link" tabindex="-1" aria-hidden="true" href="https://www.machine-learning-tool.com"
+									target="_blank" rel="noopener"></a>
 								<div class="link-mask-text">
 									<a class="btn btn-secondary" href="https://www.machine-learning-tool.com"
-										target="_blank">
+										target="_blank" rel="noopener">
 										<i class="fas fa-eye me-2"></i>View Website
 									</a>
 								</div>
@@ -323,7 +315,7 @@
 		</section>
 
 		<footer class="footer text-center py-4">
-			<small class="copyright">Copyright &copy;2025 <a href="https://github.com/drcbeatz/" target="_blank">Dr. C
+			<small class="copyright">Copyright &copy;2026 <a href="https://github.com/drcbeatz/" target="_blank" rel="noopener">Dr. C
 					Beatz</a></small>
 		</footer>
 

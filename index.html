@@ -7,12 +7,14 @@
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-G2RXPSZJFV"></script>
     <script defer src="google-analytics.js"></script>
-    <title>Bryne Carruthers Senior Backend Python Engineer Website - About Me</title>
+    <title>Bryne Carruthers | Python Backend Engineer</title>
 
     <!-- Meta -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Python backend engineer building APIs, AWS services and applied AI tools. Explore Bryne Carruthers’ Cisco, Shopify and Django projects.">
+    <link rel="canonical" href="https://www.drcbeatz.com/">
     <link rel="shortcut icon" href="favicon.ico">
 
     <!-- Google Fonts -->
@@ -26,6 +28,7 @@
 
     <!-- Theme CSS -->
     <link id="theme-style" rel="stylesheet" href="assets/css/theme-6.css">
+    <link rel="stylesheet" href="assets/css/portfolio-updates.css">
 
 </head>
 
@@ -45,15 +48,14 @@
                 <div id="navigation" class="collapse navbar-collapse flex-column">
                     <div class="profile-section pt-3 pt-lg-0">
                         <img class="profile-image mb-3 rounded-circle mx-auto"
-                            src="assets/images/bcarruthers-photo-cropped.jpg" alt="image">
+                            src="assets/images/bcarruthers-photo-cropped.jpg" alt="Portrait of Bryne Carruthers">
 
-                        <div class="bio mb-3">Senior Backend Python Engineer 
-                            (Django/DRF, FastAPI) - PostgreSQL - AWS + Terraform - Docker/CI/CD - LLM/RAG</div>
+                        <div class="bio mb-3">Python Backend Engineer<br>APIs, AWS and Applied AI</div>
                         <!--//bio-->
                         <ul class="social-list list-inline py-2 mx-auto">
-                            <li class="list-inline-item"><a href="https://www.linkedin.com/in/bryne-carruthers/"
-                                    target="_blank"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
-                            <li class="list-inline-item"><a href="https://github.com/drCBeatz/" target="_blank"><i
+                            <li class="list-inline-item"><a aria-label="LinkedIn profile" href="https://www.linkedin.com/in/bryne-carruthers/"
+                                    target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+                            <li class="list-inline-item"><a aria-label="GitHub profile" href="https://github.com/drCBeatz/" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-github-alt fa-fw"></i></a></li>
                         </ul>
                         <!--//social-list-->
@@ -71,7 +73,7 @@
                                     class="fas fa-laptop-code fa-fw me-2"></i>Portfolio</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="Bryne_Carruthers_Senior_Backend_Python_Resume.pdf" target="_blank"><i class="fas fa-file-alt fa-fw me-2"></i>Resume</a>
+                            <a class="nav-link" href="Bryne_Carruthers_Backend_Python_Resume.pdf" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt fa-fw me-2"></i>Resume</a>
                         </li>
                     </ul>
 
@@ -79,7 +81,7 @@
                         <hr class="mb-4">
                         <h4 class="toggle-name mb-3 "><i class="fas fa-adjust me-1"></i>Dark Mode</h4>
 
-                        <input class="toggle" id="darkmode" type="checkbox">
+                        <input class="toggle" id="darkmode" type="checkbox" aria-label="Dark mode">
                         <label class="toggle-btn mx-auto mb-0" for="darkmode"></label>
 
                     </div>
@@ -98,21 +100,21 @@
 
                     <div class="col">
                         <h2 class="name font-weight-bold mb-1">Bryne Carruthers</h2>
-                        <div class="tagline mb-3">Senior Backend Python Engineer</div>
-                        <div class="bio mb-4">I build secure, scalable backend systems - clean APIs, strong data models,
-                            reliable deployments, and the operational pieces (testing, CI/CD, observability, security hardening)
-                            that keep them stable in production. Please check out my <a class="text-link"
-                                href="portfolio.html">portfolio</a> and <a class="text-link" href="Bryne_Carruthers_Senior_Backend_Python_Resume.pdf" target="_blank">online
-                                resume</a>.
+                        <div class="tagline mb-3">Python Backend Engineer</div>
+                        <div class="bio mb-4">
+                            <p>I build Python backend services and tools that automate work I’ve done firsthand.
+                                At SoftServe, I’m the primary developer of a Django agent that Cisco’s email security
+                                escalation team uses to investigate misclassified emails and route cases to detection engineers.</p>
+                            <p>My other work includes a Shopify assistant that can roll back promotions automatically
+                                and a production Django chatbot that retrieves source material with PostgreSQL and pgvector.</p>
+                            <p class="mb-0">Based in Brockville, Ontario. Working remotely in Canada.</p>
                         </div>
                         <!--//bio-->
                         <div class="mb-4">
-                            <a class="btn btn-primary me-2 mb-3" href="portfolio.html"><i
-                                    class="fas fa-arrow-alt-circle-right me-2"></i><span
+                            <a class="btn btn-primary me-2 mb-3" href="portfolio.html"><span
                                     class="d-none d-md-inline">View</span> Portfolio</a>
-                            <a class="btn btn-secondary mb-3" href="Bryne_Carruthers_Senior_Backend_Python_Resume.pdf" target="_blank"><i
-                                    class="fas fa-file-alt me-2"></i><span class="d-none d-md-inline">View</span>
-                                Resume</a>
+                            <a class="btn btn-secondary mb-3" href="Bryne_Carruthers_Backend_Python_Resume.pdf" target="_blank" rel="noopener noreferrer"><i
+                                    class="fas fa-file-alt me-2"></i>Resume PDF</a>
                         </div>
                     </div>
                     <!--//col-->
@@ -128,154 +130,78 @@
 
         <section class="featured-section p-3 p-lg-5">
             <div class="container">
-                <h2 class="section-title font-weight-bold mb-5">Featured Backend Case Studies</h2>
+                <h2 class="section-title font-weight-bold mb-4">Selected engineering work</h2>
                 <div class="row">
-                    <div class="col-md-6 mb-5">
-                        <div class="card project-card">
-                            <div class="row no-gutters">
-                                <div class="col-12 col-xl-5 card-img-holder">
-                                    <img src="assets/images/JHA_screenshot3.png" class="card-img" alt="image">
-                                </div>
-                                <div class="col-12 col-xl-7">
-                                    <div class="card-body">
-                                        <h5 class="card-title"><a href="https://www.jimhandsauction.com" target="_blank"
-                                                class="theme-link">Jim Hands Auction</a></h5>
-                                        <p class="card-text">Designed and built a custom content management system using
-                                            Python/Django, with over 100,000 vistors a year; featuring responsive
-                                            design,
-                                            SEO optimization, and enhanced
-                                            security measures with an A+ rating on Mozilla Observatory.</p>
-                                        <p class="card-text"><small class="text-muted">Client: Jim & Judy Hands</small>
-                                        </p>
-                                    </div>
+                    <div class="col-md-6 mb-4">
+                        <article class="card project-card project-summary-card h-100">
+                            <a class="project-screenshot-link" href="assets/images/vajrayana_chat_screenshot1.png" target="_blank" rel="noopener noreferrer" aria-label="View full screenshot of Vajrayana AI Chat">
+                                <img class="project-screenshot" src="assets/images/vajrayana_chat_screenshot1.png" alt="Vajrayana AI Chat interface with expert selection" loading="lazy">
+                            </a>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Vajrayana AI Chat</h3>
+                                <p class="card-text">Built a production Django chatbot for a client. PostgreSQL and pgvector
+                                    find relevant passages in PDFs, web pages and video transcripts to provide context for OpenAI responses.</p>
+                                <p class="card-text">Achieved 96% test coverage with pytest and automated testing and deployment with GitHub Actions.</p>
+                                <p class="project-stack">Python · Django · PostgreSQL · pgvector · OpenAI API</p>
+                                <div class="project-links">
+                                    <a class="text-link" href="https://www.vajrayanachat.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                                    <a class="text-link" href="https://github.com/DrCBeatz/vajrayana-chat" target="_blank" rel="noopener noreferrer">View source on GitHub</a>
                                 </div>
                             </div>
-                            <div class="link-mask">
-                                <a class="link-mask-link" href="https://www.jimhandsauction.com" target="_blank"></a>
-                                <div class="link-mask-text">
-                                    <a class="btn btn-secondary" href="https://www.jimhandsauction.com" target="_blank">
-                                        <i class="fas fa-eye me-2"></i>View Website
-                                    </a>
-                                </div>
-                            </div>
-                            <!--//link-mask-->
-                        </div>
-                        <!--//card-->
+                        </article>
                     </div>
-                    <!--//col-->
-                    <div class="col-md-6 mb-5">
-                        <div class="card project-card">
-                            <div class="row no-gutters">
-                                <div class="col-12 col-xl-5 card-img-holder">
-                                    <img src="assets/images/vajrayana_chat_screenshot1.png" class="card-img"
-                                        alt="image">
-                                </div>
-                                <div class="col-12 col-xl-7">
-                                    <div class="card-body">
-                                        <h5 class="card-title"><a href="https://www.vajrayanachat.com"
-                                                class="theme-link" target="_blank">Vajrayana AI Chat</a></h5>
-                                        <p class="card-text">Vajrayana AI Chat lets the user converse with virtual
-                                            Tibetan Buddhist teachers and tulkus! Lets the user create their own
-                                            Experts to converse with; add Documents to create a knowledgebase by
-                                            uploading Documents
-                                            (text files, PDFs, web pages, & transcripts automatically generated from
-                                            Youtube video urls); and view their previous Conversations. Created using
-                                            the OpenAI Chat Completions API, with vector-based similarity search for
-                                            context retrival.</p>
-                                        <p class="card-text"><small class="text-muted">Client: Mary Ferguson</small></p>
-                                    </div>
+                    <div class="col-md-6 mb-4">
+                        <article class="card project-card project-summary-card h-100">
+                            <a class="project-screenshot-link" href="assets/images/chromaxen-screenshot.png" target="_blank" rel="noopener noreferrer" aria-label="View full screenshot of ChromaXen">
+                                <img class="project-screenshot" src="assets/images/chromaxen-screenshot.png" alt="ChromaXen colour puzzle showing rule tiles, colour sequences and target colours" width="838" height="773" loading="lazy">
+                            </a>
+                            <div class="card-body">
+                                <h3 class="card-title h5">ChromaXen</h3>
+                                <p class="card-text">Migrated a game’s high-score service from PHP to a Python REST API.
+                                    Connected API Gateway, Lambda and DynamoDB, provisioned infrastructure with Terraform,
+                                    and tested AWS interactions with pytest and Moto.</p>
+                                <p class="project-stack">Python · AWS Lambda · API Gateway · DynamoDB · Terraform</p>
+                                <div class="project-links">
+                                    <a class="text-link" href="https://chromaxen.com" target="_blank" rel="noopener noreferrer">Visit website</a>
+                                    <a class="text-link" href="https://github.com/DrCBeatz/chromaxen-dev" target="_blank" rel="noopener noreferrer">View source on GitHub</a>
                                 </div>
                             </div>
-                            <div class="link-mask">
-                                <a class="link-mask-link" href="https://www.vajrayanachat.com" target="_blank"></a>
-                                <div class="link-mask-text">
-                                    <a class="btn btn-secondary" href="https://www.vajrayanachat.com" target="_blank">
-                                        <i class="fas fa-eye me-2"></i>View Website
-                                    </a>
-                                </div>
-                            </div>
-                            <!--//link-mask-->
-                        </div>
-                        <!--//card-->
+                        </article>
                     </div>
-                    <!--//col-->
-                    <div class="col-md-6 mb-5">
-                        <div class="card project-card">
-                            <div class="row no-gutters">
-                                <div class="col-12 col-xl-5 card-img-holder">
-                                    <img src="assets/images/THA_screenshot_1.png" class="card-img" alt="image">
-                                </div>
-                                <div class="col-12 col-xl-7">
-                                    <div class="card-body">
-                                        <h5 class="card-title"><a href="https://www.therapeutichealingarts.ca"
-                                                class="theme-link" target="_blank">Therapeutic Healing Arts Website</a>
-                                        </h5>
-                                        <p class="card-text">A Custom content
-                                            management system for an acupuncture and traditional Chinese medicine
-                                            service business (made with Python/Django).</p>
-                                        <p class="card-text"><small class="text-muted">Client: Valerie Dyer, Registered
-                                                Acupuncturist</small></p>
-                                    </div>
-                                </div>
+                    <div class="col-md-6 mb-4">
+                        <article class="card project-card project-summary-card h-100">
+                            <a class="project-screenshot-link" href="assets/images/music-store-assistant-screenshot.png" target="_blank" rel="noopener noreferrer" aria-label="View full screenshot of Music Store Assistant">
+                                <img class="project-screenshot" src="assets/images/music-store-assistant-screenshot.png" alt="Music Store Assistant with a natural-language question field and promotion scheduling controls" width="1063" height="784" loading="lazy">
+                            </a>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Music Store Assistant</h3>
+                                <p class="card-text">Built a Django assistant connected to a store’s live Shopify catalog.
+                                    Staff can create, retrieve and update products through natural-language requests,
+                                    run promotions and roll back the changes automatically.</p>
+                                <p class="card-text">Migrated the Shopify Admin API integration from REST to GraphQL.</p>
+                                <p class="project-stack">Python · Django · OpenAI API · Shopify · Celery · Redis</p>
+                                <a class="text-link" href="https://github.com/DrCBeatz/music-store-assistant" target="_blank" rel="noopener noreferrer">View source on GitHub</a>
                             </div>
-                            <div class="link-mask">
-                                <a class="link-mask-link" href="https://www.therapeutichealingarts.ca"
-                                    target="_blank"></a>
-                                <div class="link-mask-text">
-                                    <a class="btn btn-secondary" href="https://www.therapeutichealingarts.ca"
-                                        target="_blank">
-                                        <i class="fas fa-eye me-2"></i>View Website
-                                    </a>
-                                </div>
-                            </div>
-                            <!--//link-mask-->
-                        </div>
-                        <!--//card-->
+                        </article>
                     </div>
-                    <!--//col-->
-
-                    <div class="col-md-6 mb-5">
-                        <div class="card project-card">
-                            <div class="row no-gutters">
-                                <div class="col-12 col-xl-5 card-img-holder">
-                                    <img src="assets/images/pvm_7.png" class="card-img" alt="image">
-                                </div>
-                                <div class="col-12 col-xl-7">
-                                    <div class="card-body">
-                                        <h5 class="card-title"><a href="https://www.pasturevalleymarketplace.com"
-                                                class="theme-link" target="_blank">Pasture Valley Marketplace</a></h5>
-                                        <p class="card-text">Pasture Valley Marketplace is an easy to use content
-                                            management system and e-commerce web app that helps connect local producers
-                                            to their customers. Dynamically generates content without knowing any HTML
-                                            or CSS. Easily generates reports on revenue and inventory.</p>
-                                        <p class="card-text"><small class="text-muted">Client: Blairich Farms</small>
-                                        </p>
-                                    </div>
-                                </div>
+                    <div class="col-md-6 mb-4">
+                        <article class="card project-card project-summary-card h-100">
+                            <a class="project-screenshot-link" href="assets/images/JHA_screenshot3.png" target="_blank" rel="noopener noreferrer" aria-label="View full screenshot of Jim Hands Auction">
+                                <img class="project-screenshot" src="assets/images/JHA_screenshot3.png" alt="Jim Hands Auction website showing auction listings" loading="lazy">
+                            </a>
+                            <div class="card-body">
+                                <h3 class="card-title h5">Jim Hands Auction</h3>
+                                <p class="card-text">Designed and built a custom Django content management system for
+                                    Jim and Judy Hands. The site supports a longstanding auction business and serves
+                                    more than 100,000 visitors a year.</p>
+                                <p class="project-stack">Python · Django · Content management</p>
+                                <a class="text-link" href="https://www.jimhandsauction.com" target="_blank" rel="noopener noreferrer">View client website</a>
                             </div>
-                            <div class="link-mask">
-                                <a class="link-mask-link" href="https://www.pasturevalleymarketplace.com"
-                                    target="_blank"></a>
-                                <div class="link-mask-text">
-                                    <a class="btn btn-secondary" href="https://www.pasturevalleymarketplace.com"
-                                        target="_blank">
-                                        <i class="fas fa-eye me-2"></i>View Website
-                                    </a>
-                                </div>
-                            </div>
-                            <!--//link-mask-->
-                        </div>
-                        <!--//card-->
+                        </article>
                     </div>
-                    <!--//col-->
-
                 </div>
-                <!--//row-->
-                <div class="text-center py-3"><a href="portfolio.html" class="btn btn-primary"><i
-                            class="fas fa-arrow-alt-circle-right me-2"></i>View Portfolio</a></div>
-
+                <a href="portfolio.html" class="btn btn-primary">View all projects</a>
             </div>
-            <!--//container-->
         </section>
         <!--//featured-section-->
 
@@ -287,20 +213,17 @@
         <section class="overview-section p-3 p-lg-5">
             <div class="container">
                 <h2 class="section-title font-weight-bold mb-3">What I do</h2>
-                <div class="section-intro mb-5">I have 7+ years of professional Python experience 
-                    (including automation and production systems) and 5+ years owning end-to-end delivery for client/product builds.
-                    Please check out my <a class="text-link" href="Bryne_Carruthers_Senior_Backend_Python_Resume.pdf" target="_blank">online resume</a> and <a class="text-link"
-                        href="portfolio.html">website portfolio</a>.</div>
+                <div class="section-intro mb-5">
+                    I develop APIs, background jobs and database integrations, then test and deploy them on AWS.
+                    My work spans internal engineering tools, client applications and production support.
+                </div>
                 <div class="row">
                     <div class="item col-6 col-lg-3">
                         <div class="item-inner">
                             <div class="item-icon"><i class="fab fa-python"></i> <img class="mb-1"
-                                    src="assets/images/django-logo.svg" width="65" /></div>
+                                    src="assets/images/django-logo.svg" width="65" alt="Django" /></div>
                             <h3 class="item-title">Python &amp; Django</h3>
-                            <div class="item-desc">Proficient in object-oriented and functional Python programming
-                                paradigms. Fluent in Django 4. Also comfortable with data-science libraries (Pandas,
-                                Matplotlib, Sci-kit-learn); building REST APIs with Django REST
-                                Framework and FastAPI; and testing with Pytest and Selenium.
+                            <div class="item-desc">Django, Django REST Framework, FastAPI and Flask for APIs and backend services. Automated tests with pytest, and background jobs with Celery and Redis.
                             </div>
                         </div>
                         <!--//item-inner-->
@@ -310,13 +233,9 @@
                     <div class="item col-6 col-lg-3">
                         <div class="item-inner">
                             <div class="item-icon"><i class="fab fa-aws"></i> <img
-                                    src="assets/images/Terraform-LogoMark_onDark.svg" width="28" /> </div>
+                                    src="assets/images/Terraform-LogoMark_onDark.svg" width="28" alt="Terraform" /> </div>
                             <h3 class="item-title">AWS &amp; Terraform</h3>
-                            <div class="item-desc">Experienced in deploying secure, scalable and cost-efficient
-                                applications to AWS (EC2, S3, RDS,
-                                Lambda,
-                                DynamoDB) using Terraform for
-                                Infrastructure as Code (IaC).
+                            <div class="item-desc">Deploying applications with EC2, RDS, S3, Lambda and DynamoDB, with infrastructure managed in Terraform. AWS Certified Developer – Associate and Solutions Architect – Associate, earned in 2026.
                             </div>
                         </div>
                         <!--//item-inner-->
@@ -327,9 +246,8 @@
                         <div class="item-inner">
                             <div class="item-icon"><i class="fab fa-js-square me-2"></i> <i class="fab fa-react"></i> <i
                                     class="fab fa-node me-2"></i></div>
-                            <h3 class="item-title">ES6 JavaScript, Typescript, React & Node JS</h3>
-                            <div class="item-desc">Proficient in ES6 Javascript, Typescript, React & Node JS for
-                                creating single page applications and full stack applications.</div>
+                            <h3 class="item-title">React &amp; TypeScript</h3>
+                            <div class="item-desc">Building React and TypeScript interfaces for Python APIs, including a supplier directory used by music store staff.</div>
                         </div>
                         <!--//item-inner-->
                     </div>
@@ -339,10 +257,8 @@
                         <div class="item-inner">
                             <div class="item-icon"><i class="fab fa-docker"></i> <i class="fab fa-github"></i>
                             </div>
-                            <h3 class="item-title">Docker, Git/Github &amp; Github Actions</h3>
-                            <div class="item-desc">Containerization using Docker & Docker Compose; Version control
-                                with Git/Github;
-                                Continuous Integration & Deployment (CI/CD) using Github Actions.
+                            <h3 class="item-title">Docker &amp; GitHub Actions</h3>
+                            <div class="item-desc">Containerized services with Docker and Docker Compose, version control with Git, and automated testing and deployments with GitHub Actions.
                             </div>
                         </div>
                         <!--//item-inner-->
@@ -354,9 +270,7 @@
                             <div class="item-icon"><i class="fa fa-database"></i>
                             </div>
                             <h3 class="item-title">MySQL &amp; PostgreSQL</h3>
-                            <div class="item-desc">Proficient in
-                                native SQL and robust
-                                relational database design.
+                            <div class="item-desc">Relational data models, SQL reporting and API integrations. PostgreSQL with pgvector for retrieval-augmented generation (RAG).
                             </div>
                         </div>
                         <!--//item-inner-->
@@ -365,7 +279,7 @@
 
                     <div class="item col-6 col-lg-3">
                         <div class="item-inner">
-                            <div class="item-icon"></i><i class="fab fa-html5 me-2"></i><i class="fab fa-css3-alt"></i>
+                            <div class="item-icon"><i class="fab fa-html5 me-2"></i><i class="fab fa-css3-alt"></i>
                             </div>
                             <h3 class="item-title">HTML, CSS</h3>
                             <div class="item-desc">Proficient in HTML 5 (including semantic markup and accessible web
@@ -388,7 +302,7 @@
         </div>
 
         <footer class="footer text-center py-4">
-            <small class="copyright">Copyright &copy;2025 <a href="https://github.com/drcbeatz/" target="_blank">Dr. C
+            <small class="copyright">Copyright &copy;2026 <a href="https://github.com/drcbeatz/" target="_blank" rel="noopener noreferrer">Dr. C
                     Beatz</a></small>
         </footer>
 
